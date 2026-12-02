@@ -1,0 +1,8 @@
+version: '3.8'
+services:
+  adhdn-app:
+    build: .
+    volumes:
+      - ./results:/app/results
+    environment:
+      - PYTHONUNBUFFERED=1
